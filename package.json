@@ -14,7 +14,7 @@
     "next": "16.5.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-spinners": "^0.17.0"
+    "react-spinners": "^0.18.0"
   },
   "devDependencies": {
     "@jest/globals": "30.5.2",
