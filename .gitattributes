@@ -1,0 +1,3 @@
+# rulesyncで.rulesync/から生成するファイル（GitHubのPRの差分では折りたたむ）
+CLAUDE.md linguist-generated=true
+.github/copilot-instructions.md linguist-generated=true
