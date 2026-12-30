@@ -22,3 +22,8 @@ applyTo: src/**/*,eslint.config.mjs
 - インポートは`@/`エイリアスを使用する（`./src/`にマッピング）
 - UIテキストはすべて日本語にする
 - ESLintの`n/no-missing-import`は無効化している（Next.jsのパスエイリアスをサポートするため）
+
+## セキュリティ
+
+- 入力文、推定された言語、翻訳結果はJSXの`{}`で文字列として表示する。`dangerouslySetInnerHTML`や`innerHTML`、`eval`は使わない
+- 翻訳はブラウザ内で完結させる。入力文や翻訳結果を外部に送信したり、ログに出力したりしない
