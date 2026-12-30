@@ -1,6 +1,9 @@
-# CLAUDE.md
+# このリポジトリで作業するためのガイド
 
-This file provides guidance to Claude Code when working with code in this repository.
+This file provides guidance to AI agents when working with code in this repository.
+
+`CLAUDE.md`と`.github/copilot-instructions.md`はrulesyncで生成しています。
+直接編集せず、`.rulesync/rules/`を編集してから`bunx rulesync generate`を実行してください。
 
 ## プロジェクト概要
 

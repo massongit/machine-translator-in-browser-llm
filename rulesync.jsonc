@@ -1,0 +1,7 @@
+{
+  // .rulesync/ のルールから各AIエージェント向けのファイルを生成する
+  "targets": ["claudecode", "copilot"],
+  "features": ["rules"],
+  "outputRoots": ["."],
+  "delete": true,
+}
